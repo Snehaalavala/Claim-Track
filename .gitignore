@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Environment
+venv/
+.venv/
+.env
+*.env
+
+# VSCode
+.vscode/
+
+# Django
+/media/
+staticfiles/
+
+# Docker
+*.log
+docker-compose.override.yml
+db_data/
+
+# Mac / Linux system files
+.DS_Store
